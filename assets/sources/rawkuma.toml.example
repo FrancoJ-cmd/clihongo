@@ -1,0 +1,32 @@
+id = "rawkuma"
+label = "Rawkuma"
+kind = "manga"
+lang = "ja"
+description = "Japanese raw manga. Included as the worked example of a mixed descriptor — chapters come from a JSON API, pages are scraped out of HTML."
+caveat = "This site is not licensed to distribute what it hosts, and clihongo does not endorse it. It ships switched off; renaming this file is your decision, not the app's. It is here because it is the clearest real example of [chapters] over JSON with [pages] over HTML."
+referer = "https://rawkuma.net/"
+
+[suggest]
+url = "https://rawkuma.net/wp-json/wp/v2/manga?per_page={limit}"
+items = ""
+reference = "slug"
+title = "title.rendered"
+snippet = "excerpt.rendered"
+
+[search]
+url = "https://rawkuma.net/wp-json/wp/v2/manga?search={query}&per_page={limit}"
+items = ""
+reference = "slug"
+title = "title.rendered"
+snippet = "excerpt.rendered"
+
+[chapters]
+url = "https://rawkuma.net/wp-json/wp/v2/chapter?search={reference}&per_page=100"
+items = ""
+reference = "slug"
+title = "title.rendered"
+newest_first = true
+
+[pages]
+url = "https://rawkuma.net/{chapter}/"
+images = "section[data-image-data] img"

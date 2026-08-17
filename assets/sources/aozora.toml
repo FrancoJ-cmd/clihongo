@@ -1,0 +1,18 @@
+id = "aozora"
+label = "青空文庫（夏目漱石）"
+kind = "book"
+lang = "ja"
+description = "Public-domain Japanese literature, read straight off the page — furigana on nearly every kanji."
+caveat = "Texts from before 1946 use pre-reform kanji and kana spellings. Change the [index] url to another person page for a different author."
+
+[index]
+url = "https://www.aozora.gr.jp/index_pages/person148.html"
+items = "ol li a"
+
+[scrape]
+url = "{reference}"
+body = "div.main_text"
+title = "h1.title"
+author = "h2.author"
+follow = "a[href$='.html'][href*='files/']"
+charset = "shift_jis"

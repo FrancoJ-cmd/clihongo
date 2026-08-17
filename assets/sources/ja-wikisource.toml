@@ -1,0 +1,24 @@
+id = "ja-wikisource"
+label = "ウィキソース — Wikisource (ja)"
+kind = "book"
+lang = "ja"
+description = "Public-domain Japanese texts: literature, historical documents, translated classics and law. Freely licensed (CC BY-SA), so this source ships with clihongo."
+caveat = "Much of this is pre-war writing — older kanji forms, older kana spellings, and legal or official prose. Rewarding, but not a beginner's first read."
+
+[suggest]
+url = "https://ja.wikisource.org/w/api.php?action=query&list=random&rnnamespace=0&rnlimit={limit}&format=json&formatversion=2"
+items = "query.random"
+reference = "title"
+title = "title"
+
+[search]
+url = "https://ja.wikisource.org/w/api.php?action=query&list=search&srsearch={query}&srlimit={limit}&format=json&formatversion=2"
+items = "query.search"
+reference = "title"
+title = "title"
+words = "wordcount"
+
+[fetch]
+url = "https://ja.wikisource.org/w/api.php?action=query&prop=extracts&explaintext=1&titles={reference}&format=json&formatversion=2&redirects=1"
+title = "query.pages.0.title"
+body = "query.pages.0.extract"

@@ -1,0 +1,36 @@
+[package]
+name = "clihongo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bzip2 = "0.6.1"
+chrono = "0.4.45"
+crossterm = "0.29.0"
+directories = "6.0.0"
+encoding_rs = "0.8.35"
+flate2 = "1.1.9"
+image = { version = "0.25.10", default-features = false, features = ["webp", "jpeg", "png", "gif"] }
+lindera = "5.1.0"
+quick-xml = "0.40.1"
+rand = "0.10.2"
+ratatui = "0.30.2"
+ratatui-image = { version = "11.0.6", default-features = false, features = ["crossterm"] }
+reqwest = { version = "0.13.4", features = ["blocking", "query"] }
+rodio = { version = "0.22.2", default-features = false, features = ["playback", "mp3", "wav", "vorbis", "flac"] }
+rusqlite = { version = "0.40.1", features = ["bundled"] }
+rusqlite_migration = "2.6.0"
+scraper = { version = "0.27.0", default-features = false, features = ["errors"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.151"
+tar = "0.4.46"
+toml = "1.1.4"
+tui-big-text = "0.8.8"
+unicode-width = "0.2.2"
+
+[dev-dependencies]
+toml = "1.1.4"
+
+[[test]]
+name = "network"
+test = false

@@ -1,0 +1,893 @@
+# clihongo — English catalogue. This file is a schema: every other language file
+# mirrors these keys. A missing key falls back to the English text here, so a partial
+# translation degrades one line at a time instead of showing blanks.
+#
+# {name} placeholders are substituted at runtime so they are the same in all the languages.
+# Keys ending in .one / .other represent singular and plural forms.
+
+[language]
+en = "English"
+
+[theme]
+void = "Void \u2014 violet & gold"
+ember = "Ember \u2014 rust & amber"
+frost = "Frost \u2014 ice & steel"
+shu = "Shu \u6731 \u2014 vermilion & bone"
+
+[common]
+back = "Back"
+quit = "Quit"
+continue_hint = "[Enter] continue"
+quit_hint = "[q] quit"
+skip_hint = "[s] skip"
+back_to_menu = "[Enter] back to the menu"
+
+[menu]
+title = "clihongo"
+read = "Read"
+exams = "Exams"
+exams_none = "no exams yet, try adding some"
+exams_available.one = "{count} exam ready"
+exams_available.other = "{count} exams ready"
+settings = "Settings"
+stats = "Stats"
+quit = "Quit"
+
+[menu.learn]
+label = "Learn new"
+counter = "learned today {learned}/{target}"
+hit_target = "you've hit today's suggestion, keep going or rest"
+review_gated = "you've reached the max pending review content; go review and come back when you've progressed"
+exhausted = "You've learned everything available!!"
+
+[menu.review]
+label = "Review"
+due.one = "{count} card due"
+due.other = "{count} cards due"
+next_due = "nothing due right now; next in {time}"
+nothing = "nothing to review yet; learn something first"
+
+[review]
+title = "Review"
+typed_hint = "Type the reading in romaji"
+correct = "CORRECT"
+wrong = "WRONG"
+skipped = "skipped"
+caught_up = "Nothing left to review, you're caught up."
+remaining.one = "{count} left"
+remaining.other = "{count} left"
+
+[review.hint]
+typed = "[Enter] answer   [F5] replay   [Tab] skip   [Esc] quit"
+choice = "[1-{last}] or [\u2191\u2193]  [Enter] answer   [r] replay   [s] skip   [q] quit"
+feedback = "[Enter] continue   [q] quit"
+
+[review.prompt]
+kana = "{character}\nHow is this read?"
+kanji_meaning = "{character}\nWhat does this mean?"
+word_meaning = "{headword}\nWhat does this mean?"
+word_for_meaning = "{meaning}\nWhich word means this?"
+sentence = "{sentence}\nWhat does this mean?"
+listen_meaning = "\u266a\nListen, what does it mean?"
+listen_sentence = "\u266a\nListen, which sentence was it?"
+listen_reading = "\u266a\nListen and type what you hear in romaji"
+
+[review.summary]
+title = "Session summary"
+none = "No cards answered this session."
+reviewed = "Reviewed"
+correct = "Correct"
+skipped = "Skipped"
+
+# Study screens label each field with its [help.*] label, so the section titles on
+# the left and the explanations in the [h] column always read the same.
+[study]
+sentence = "Sentence"
+listening = "Listening"
+word = "Word"
+kanji = "Kanji"
+strokes.one = "{count} stroke"
+strokes.other = "{count} strokes"
+
+[study.grade]
+primary = "grade {grade}, taught in year {grade} of primary school"
+secondary = "secondary school, taught after year 6"
+names = "name kanji, used mostly in personal names"
+other = "grade {grade}"
+
+# KANJIDIC2 carries the pre-2010 level: 1 hardest … 4 easiest (today's N5–N1).
+[study.jlpt]
+banded = "Level {level} of 4 · {band}"
+plain = "Level {level}"
+band.1 = "hardest"
+band.2 = "harder"
+band.3 = "easier"
+band.4 = "easiest"
+
+[study.freq]
+banded = "#{rank} · among the {band} most common words"
+plain = "#{rank}"
+
+[slide]
+hint = "[Enter] continue   [\u2191\u2193] scroll   [q] pause"
+replay_hint = "[r] replay"
+help_hint = "[h] help"
+
+[lesson.kana_reference]
+title = "Reference chart: hiragana + katakana"
+
+[lesson.kana_row]
+heading = "{type}: {title}"
+
+[settings]
+title = "Settings"
+hint = "[\u2191\u2193] choose   [\u2190\u2192] change   [q] back"
+
+[settings.language]
+label = "Language"
+title = "Language"
+hint = "Translations live in ~/.local/share/clihongo/i18n/. Drop a .toml there to add one."
+
+[settings.theme]
+label = "Theme"
+
+[settings.help]
+label = "Field help"
+
+[settings.romaji]
+label = "Romaji on slides"
+on = "on"
+off = "off"
+
+[settings.kana]
+label = "Kana input"
+
+[settings.daily]
+label = "New per day"
+title = "New items per day"
+hint = "How many new items to suggest each day ({min}\u2013{max})."
+
+# Shown in the side panel on study screens, toggled with [h]. One entry per field
+# the screen displays. Keep each text to a few short lines (the column is narrow).
+
+[help.meanings]
+label = "Meanings"
+text = "English keywords, not translations. Kanji are building blocks; words are built from them."
+
+[help.on]
+label = "On reading (音読み)"
+text = "Reading borrowed from Chinese. Used when the kanji joins other kanji in a compound."
+
+[help.kun]
+label = "Kun reading (訓読み)"
+text = "Native Japanese reading. Used when the kanji stands alone or takes kana endings."
+
+[help.grade]
+label = "Grade"
+text = "When Japanese schools teach it. Earlier grades are the kanji you will meet most often."
+
+[help.jlpt]
+label = "JLPT (pre-2010)"
+text = "Band on the old four-level exam: 4 easiest, 1 hardest."
+
+[help.strokes]
+label = "Strokes"
+text = "Strokes needed to write it. Order matters for handwriting and paper lookup."
+
+[help.reading]
+label = "Reading"
+text = "How it is pronounced, in kana. This is what review asks you to type."
+
+[help.romaji]
+label = "Romaji"
+text = "Latin spelling of the reading. A crutch; turn it off in Settings when ready."
+
+[help.senses]
+label = "Meanings"
+text = "Each line is a separate sense. Review cycles through them over time."
+
+[help.freq]
+label = "Frequency"
+text = "Rank in a frequency list of real Japanese. #1 is the most common word."
+
+[help.translation]
+label = "Translation"
+text = "What the sentence means. Review shows the Japanese and asks you to pick it."
+
+[help.breakdown]
+label = "Breakdown"
+text = "Each word with its reading and meaning. Particles show their function."
+
+# One block per built-in source. `label` names it, `description` says what it is and
+# `caveat` what you'll find. Try to keep caveats factual. 
+[source.wikipedia]
+label = "Wikipedia"
+description = "Japanese Wikipedia. Read the week's most-read pages, or search any topic you like."
+caveat = "Encyclopedic writing: precise, a little formal. Free to read and reuse (CC BY-SA)."
+
+[source.syosetu]
+label = "小説家になろう"
+description = "Japan's largest web-novel site. Where Re:Zero, Overlord and 転生したらスライムだった件 all started."
+caveat = "Written by amateurs and professionals alike, so quality varies. Authors publish it free; clihongo caches it locally for you and nothing more."
+
+[reading]
+title = "Read"
+sources = "Sources"
+search = "Search"
+searching = "searching…"
+fetching = "fetching…"
+no_results = "nothing found"
+offline = "Couldn't reach {source}: {error}"
+empty = "Nothing here yet. Press [s] to pick a source and find something to read."
+document_note = "{source} · {units} paragraphs · {notes} notes"
+no_notes = "No notes yet. While reading, [b] bookmarks a paragraph and [n] writes a note on it."
+note_at = "paragraph {position}"
+
+library_hint = "[\u2191\u2193] pick  [\u2190\u2192] filter  [/] find  [Enter] read  [s] sources  [d] delete  [q] back"
+sources_hint = "[\u2191\u2193] choose  [Enter] browse  [a] add from a URL  [t] add a descriptor  [x] remove  [q] back"
+listing_hint = "[\u2191\u2193] pick  [/] search  [Enter] read  [q] back"
+reader_hint = "[hjkl/\u2191\u2193] move  [w/b] word  [\u2190\u2192] ¶  [v] select  [Enter] look up  [b] mark  [n] note  [m] notes  [p] post-its  [q] back"
+online_hint = "online · not saved  [hjkl/\u2191\u2193] move  [\u2190\u2192] ¶  [v] select  [Enter] look up  [n] note  [q] back"
+position = "¶{position}/{total} · {percent}%"
+select_hint = "selecting · [\u2190\u2192/hl] char  [\u2191\u2193/jk] line  [w/b] word  [0/$] ends  [a] ¶  [Enter] look up  [m] highlight  [n] note  [Esc] cancel"
+save_failed = "That document could not be saved."
+save_error = "Could not save: {error}"
+confirm_hint = "[y] yes   [n] no"
+save_for_notes = "This document is only open, not saved. Save it so notes and bookmarks have somewhere to live?"
+save_for_later = "Save this document to your library, so you can come back to it and annotate it offline?"
+notes_hint = "[\u2191\u2193] pick  [Enter] open  [g] jump  [d] delete  [q] back"
+note_hint = "[\u2191\u2193] scroll  [g] jump to the paragraph  [q] back"
+input_hint = "[Enter] confirm  [Esc] cancel"
+kana_toggle = "[Tab] kana"
+filter_prompt = "Find in your library"
+matches.one = "{count} match"
+matches.other = "{count} matches"
+note_prompt = "Note"
+label_prompt = "Label (optional)"
+
+[reading.kind]
+all = "all"
+article = "articles"
+book = "novels"
+manga = "manga"
+
+[reading.measure]
+chapters.one = "{count} chapter"
+chapters.other = "{count} chapters"
+views = "{count} views"
+words = "{count} words"
+chars = "{count} characters"
+
+[reading.chapter]
+numbered = "Chapter {number}"
+list_title = "{title} · chapters"
+none = "This series has no chapters yet."
+page_of = "page {page} of {total}"
+downloading = "fetching page {page} of {total}…"
+resume = "last read: {title}"
+mark = "last read"
+hint = "[enter] read  ·  [j/k] move  ·  [q] back"
+page_hint = "[space] on  ·  [j/k] scroll  ·  [\u2190/\u2192] page  ·  [q] back"
+scrolled = "{shown}/{tall}"
+
+[reading.note]
+bookmark = "bookmark"
+highlight = "highlight"
+untagged = "note"
+
+# Shown once at the top of the source list. The point is to be straight with people:
+# these are the sources clihongo can ship, and they are not where your favourite
+# series lives.
+[reading.notice]
+legal = "These are sources that are free to read and stable enough to still be here next year, openly licensed or published free by their authors."
+missing = "That means your favourite manga or light novel probably isn't here. Licensed series live behind their publishers, and mirrors that carry them tend to vanish."
+custom = "Add a source of your own and point it wherever you like, what you read is your business."
+
+[bootstrap]
+title = "bootstrap"
+caption = "assembling the archive"
+
+[stats]
+title = "Stats"
+learned = "Learned"
+reviewed = "Reviewed"
+studied = "Studied"
+recent = "Recent sessions"
+no_sessions = "No review sessions yet."
+correct = "{percent} correct"
+mastered = "{count} mastered"
+streak = "Streak {count}"
+cards.one = "{count} card"
+cards.other = "{count} cards"
+answers.one = "{count} answer"
+answers.other = "{count} answers"
+sessions.one = "{count} session"
+sessions.other = "{count} sessions"
+
+[time]
+minutes = "{count}m"
+hours = "{count}h"
+days = "{count}d"
+
+[lesson.welcome]
+heading = """
+Before you start"""
+body = """
+This tool is built for practice and repetition, not to replace any form of professional teaching.
+The slides ahead (kana now, more added over time) give you just enough to get moving, but they are not a textbook.
+
+If something like the counter system or the number-reading rules does not click, or you run into
+something you simply can't make sense of, that is completely normal. Look it up properly: a class,
+a textbook, or a grammar guide will explain it better than a simple slide can.
+
+What this tool is genuinely good at is repetition. Drilling kana, kanji, and words until they are automatic works
+whether you are studying on your own or backing up a Japanese class with independent practice. Understanding
+often follows the repetition, not the other way around.
+
+Simply put, the app is meant to take you from absolute beginner to being able to travel to Japan and at the very
+least handle yourself. But it is pretty limited when explaining concepts, especially complex ones, so it is up to
+you to look up anything you don't understand, whether that means reading up on the word or talking it through with
+your favourite AI.
+
+One more thing: everything here is assembled automatically from open dictionaries and frequency lists, with nobody
+hand-checking each entry. Pinning down a whole language this way is genuinely hard, and Japanese especially so:
+homophones, words normally written in kana, particles that collide with rare kanji. So once in a while a word may
+show up in an odd spot or with a strange reading. That is a data quirk, not a mistake on your end; treat it as noise and keep going.
+
+Remember that the main focus of this tool is to be 100% offline after the initial bootstrap, which makes AI enhancement or querying external
+sources and services impossible."""
+
+[lesson.numbers]
+s1_heading = """
+The ten digits"""
+s1_body = """
+0  〇 / 零   zero, rei    zero is spoken more often than either kanji is written
+1  一        ichi
+2  二        ni
+3  三        san
+4  四        yon         also し (shi), but shi is avoided: homophone of 死 \"death\"
+5  五        go
+6  六        roku
+7  七        nana        also しち (shichi); なな preferred, less confusable with いち
+8  八        hachi
+9  九        kyū         also く (ku); survives mainly in fixed phrases like 九時
+
+You will see 4, 7, and 9 written two ways for the rest of your Japanese life. There is no single correct choice, context and habit decide, but よん・なな・きゅう are the safer default in speech, precisely because they cannot be misheard for another digit."""
+s2_heading = """
+Place values, and why 1,020,121 doesn't split where you'd expect"""
+s2_body = """
+十   10               jū
+百   100              hyaku
+千   1,000            sen
+万   10,000           man
+億   100,000,000      oku
+兆   1,000,000,000,000  chō
+
+English groups digits in threes (1,000 / 1,000,000 / 1,000,000,000: thousand, million, billion). Japanese groups in fours, anchored on 万 (10,000): 一万 / 一億 / 一兆. This mismatch is the single biggest source of \"wait, how many zeros\" confusion when reading a large number aloud: the digits are the same, but where you mentally pause is different. The worked example ahead walks through exactly this."""
+s3_heading = """
+Building 11-99"""
+s3_body = """
+Two-digit numbers are just spoken concatenation: tens-digit + 十 + ones-digit. No \"and\", no extra word.
+
+10   十        jū
+11   十一      jū-ichi
+20   二十      ni-jū
+21   二十一    ni-jū-ichi
+99   九十九    kyū-jū-kyū
+
+Notice exactly 10 is just 十 on its own, no leading 一. That is true up through 千; it changes at 万."""
+s4_heading = """
+Hundreds: where sound changes start"""
+s4_body = """
+百 (hyaku) is regular after most digits, but three digits force a consonant change for smoother pronunciation, the same doubling and voicing feel from small っ and dakuten.
+
+100  百    hyaku
+200  二百  ni-hyaku
+300  三百  san-byaku    <- voiced
+400  四百  yon-hyaku
+600  六百  ro-ppyaku    <- doubled
+800  八百  ha-ppyaku    <- doubled
+?00  何百  nan-byaku    <- voiced
+
+Three changes to remember: 3 voices hyaku to byaku; 6 and 8 double it to ppyaku (and shorten roku to ro, hachi to ha); \"how many hundred\" (何百) also takes byaku. Every other digit (1, 2, 4, 5, 7, 9) stays perfectly regular."""
+s5_heading = """
+Thousands: a different pair changes this time"""
+s5_body = """
+1,000  千    sen
+2,000  二千  ni-sen
+3,000  三千  san-zen      <- voiced
+4,000  四千  yon-sen
+8,000  八千  ha-ssen      <- doubled
+?,000  何千  nan-zen      <- voiced
+
+Only 3 (becomes zen) and 8 (becomes ssen, with hachi shortening to ha) change here; 6 stays regular this time (六千 is plain roku-sen), which is precisely why these have to be memorized per place-value rather than derived from one universal rule."""
+s6_heading = """
+万 and beyond: the leading 一 comes back"""
+s6_body = """
+万 and 億 are fully regular for sound changes (no byaku/zen-style shifts), but they break the \"no leading 一\" habit from the last few slides: unlike 十/百/千, 万 on its own always needs it.
+
+10,000       一万   ichi-man   (never just 万)
+20,000       二万   ni-man
+100,000,000  一億   ichi-oku   (never just 億)"""
+s7_heading = """
+Worked example: reading 1,020,121"""
+s7_body = """
+1. Group the digits in fours from the right, not threes: 102 | 0121
+2. The right group (0121) is read as a plain number under 万: 百二十一, hyaku-ni-jū-ichi (121).
+3. The left group (102) is read as a plain number, then gets 万 attached: 百二万, hyaku-ni-man (102-man, i.e. 1,020,000).
+4. Read left-to-right, groups just sit next to each other, no extra word between them: 百二万百二十一
+
+hyaku-ni-man hyaku-ni-jū-ichi: that's the whole number. No sound changes fire here (no 3/6/8 in either group), so it's a clean chain once you know where to cut the number into groups of four."""
+s8_heading = """
+Counters: why \"three\" isn't always 三"""
+s8_body = """
+Japanese doesn't count bare objects the way English does. Every noun takes a counter word (助数詞, josūshi) matched to its shape or category: long thin things, flat things, small animals, people, and the digit fuses onto that counter, not the other way around. There are dozens of counters; you'll meet most of them as ordinary vocabulary over time. The next few slides cover the handful you'll hit immediately, and the pattern that makes the rest learnable."""
+s9_heading = """
+つ: the generic counter"""
+s9_body = """
+For anything that doesn't have a specific counter yet (or when you can't remember it), native Japanese counting words 1-10 work as a fallback for small objects in general.
+
+1  ひとつ    6   むっつ
+2  ふたつ    7   ななつ
+3  みっつ    8   やっつ
+4  よっつ    9   ここのつ
+5  いつつ    10  とお
+
+This entire set is irregular by nature: it's the old native Japanese number system, not built from 一/二/三 at all, which is exactly why it's memorized as a unit rather than derived."""
+s10_heading = """
+人: counting people"""
+s10_body = """
+1  ひとり    4  よにん
+2  ふたり    5  ごにん
+3  さんにん  ?  なんにん
+
+1 and 2 people are wholly irregular words (hitori, futari; borrowed from the old counting system, not 一人/二人 read normally). 4 people drops the \"n\" from yon: よにん, not よんにん. From 3 onward it's otherwise regular: digit + にん."""
+s11_heading = """
+本: long, thin objects (bottles, pencils, trees...)"""
+s11_body = """
+1   いっぽん   6   ろっぽん
+2   にほん     7   ななほん
+3   さんぼん   8   はっぽん
+4   よんほん   9   きゅうほん
+5   ごほん     10  じっぽん / じゅっぽん
+
+This is the pattern to actually internalize, because it recurs across most counters starting with h/f (本, 匹, 分...): 1, 6, 8, 10 double into っぽん (the same small-っ doubling from the kana deck); 3 voices ほん to ぼん (the same voicing idea as hundreds' byaku). Once this clicks for 本, counters like 匹 (small animals) and 分 (minutes) follow the same shape with the same triggers."""
+s12_heading = """
+枚 & 回: regular counters, for contrast"""
+s12_body = """
+count   枚 (flat: paper, plates)   回 (times, occurrences)
+1       いちまい                    いっかい
+3       さんまい                    さんかい
+6       ろくまい                    ろっかい
+10      じゅうまい                  じっかい
+
+枚 starts with an \"m\" sound, which never triggers the っ-doubling pattern, so it's regular straight through: a useful baseline. 回 starts with \"k\", which, like 本's \"h\", doubles after 1, 6, and 10, the same family of triggers as everywhere else in this deck."""
+s13_heading = """
+The pattern, named"""
+s13_body = """
+You've now seen the same handful of sound changes surface repeatedly: small っ, hundreds, thousands, and counters. It's the same underlying habit of Japanese pronunciation each time: 1, 6, 8, and 10 tend to double the consonant that follows them (k becomes っk, h becomes っp), and 3 tends to voice it (h becomes b). Once you can hear that pattern, a counter you've never seen before stops being a fresh memorization and starts being a guess you can make with real confidence. You'll get to test that guess directly later: building arbitrary numbers, rather than reading the fixed set here, is a review/quiz feature, not part of this one-time intro."""
+
+[lesson.kana]
+hiragana_vowel_title = """
+Vowels"""
+hiragana_vowel_body = """
+Every other kana in this deck is one consonant plus one of these five vowels. Say them short and clean: a, i, u, e, o. Length matters later, so do not let any of these drift into a lazy double beat."""
+hiragana_k_title = """
+K-row"""
+hiragana_k_body = """
+Plain and regular: consonant plus the five vowels in order. This is the pattern every row follows unless a note says otherwise."""
+hiragana_s_title = """
+S-row"""
+hiragana_s_body = """
+し is \"shi\", not \"si\": the one break in this row. You will see this exact shape, one cell quietly not matching the rest, a few more times."""
+hiragana_t_title = """
+T-row"""
+hiragana_t_body = """
+ち is \"chi\" and つ is \"tsu\": two breaks in one row. つ is the base of the small-tsu doubling rule; ち is the base of the cha/chu/cho combos, both coming up later in this deck."""
+hiragana_n_title = """
+N-row"""
+hiragana_n_body = """
+Regular. Do not confuse this row's なにぬねの with the standalone ん later; that one is its own consonant with no vowel attached."""
+hiragana_h_title = """
+H-row"""
+hiragana_h_body = """
+ふ sits between \"hu\" and \"fu\": a soft breath through nearly-closed lips. Two grammar-only traps live here too: は as the topic particle is read \"wa\", and へ as the direction particle is read \"e\". As an ordinary syllable inside a word, both read exactly as written."""
+hiragana_m_title = """
+M-row"""
+hiragana_m_body = """
+Regular."""
+hiragana_y_title = """
+Y-row"""
+hiragana_y_body = """
+Only three: ya, yu, yo. There is no modern \"yi\" or \"ye\". Shrunk down, these three shapes build the yōon combos later in this deck."""
+hiragana_r_title = """
+R-row"""
+hiragana_r_body = """
+Not an English R. Japanese r is a single flap of the tongue against the ridge behind your teeth, closer to the \"tt\" in American \"butter\" or a light D."""
+hiragana_w_title = """
+W-row"""
+hiragana_w_body = """
+The w-row shrank over centuries; only wa and wo survive. を is written \"wo\" historically but pronounced exactly like お (\"o\"). In practice you will only see を as the object-marking particle, essentially never inside an ordinary word."""
+hiragana_n_standalone_title = """
+ん"""
+hiragana_n_standalone_body = """
+The only kana that is a consonant with no vowel attached, and the only one that can end a word alone. It counts as a full beat by itself. Its sound shifts with what follows (closer to an English \"m\" before ば/ぱ/ま), but that happens naturally once you are saying real words; do not force it."""
+hiragana_g_title = """
+Voiced k"""
+hiragana_g_body = """
+Two small strokes (dakuten) in the top-right corner turn a breathy consonant into its voiced twin: k to g, s to z, t to d, h to b. Same characters, same vowel order, just voiced."""
+hiragana_z_title = """
+Voiced s"""
+hiragana_z_body = """
+Same break as し: じ is \"ji\", not \"zi\"."""
+hiragana_d_title = """
+Voiced t"""
+hiragana_d_body = """
+ぢ and づ sound identical to じ and ず: a leftover of old spelling, not a real pronunciation difference. They are rare, showing up mostly when a ち/つ word gets voiced inside a compound. Recognize them by sight more than expect to produce them."""
+hiragana_b_title = """
+Voiced h"""
+hiragana_b_body = """
+Regular: the voiced twin of the h-row."""
+hiragana_p_title = """
+Handakuten h"""
+hiragana_p_body = """
+A small circle (handakuten, not two strokes) in the same corner only ever applies to the h-row, turning it into a crisp \"p\" instead of a voiced \"b\"."""
+note1_heading = """
+Small tsu: doubling the next consonant"""
+note1_body = """
+A tiny つ, written at roughly a third its normal size, makes no sound of its own. It tells you to hold and double the consonant right after it, and it takes up a full beat while doing it. がっこう (school) is four beats: ga, a held silent stop, ko, u, not \"gakko\" said fast. This same doubling reappears constantly once you reach the number system, so get comfortable with the feel of it now."""
+note2_heading = """
+Long vowels: length changes the word"""
+note2_body = """
+Holding a vowel for a second beat is not emphasis, it is a different word: おばさん (aunt) versus おばあさん (grandmother). Hiragana spells this by repeating the vowel, or the vowel it sounds like: え is usually lengthened with い (せんせい), お usually with う (とうきょう)."""
+hiragana_k_combo_title = """
+きゃ きゅ きょ"""
+hiragana_k_combo_body = """
+Any i-column kana followed by a shrunk ya/yu/yo fuses into a single beat, not two: きゃ is one syllable (\"kya\"), not \"ki-ya\". This is the pattern the rest of this section follows."""
+hiragana_s_combo_title = """
+しゃ しゅ しょ"""
+hiragana_s_combo_body = """
+Follows し's own quirk: sha/shu/sho, not sya/syu/syo."""
+hiragana_t_combo_title = """
+ちゃ ちゅ ちょ"""
+hiragana_t_combo_body = """
+Follows ち's own quirk: cha/chu/cho, not tya/tyu/tyo."""
+hiragana_n_combo_title = """
+にゃ にゅ にょ"""
+hiragana_n_combo_body = """
+Regular fusion."""
+hiragana_h_combo_title = """
+ひゃ ひゅ ひょ"""
+hiragana_h_combo_body = """
+Regular fusion."""
+hiragana_m_combo_title = """
+みゃ みゅ みょ"""
+hiragana_m_combo_body = """
+Regular fusion."""
+hiragana_r_combo_title = """
+りゃ りゅ りょ"""
+hiragana_r_combo_body = """
+Regular fusion."""
+hiragana_g_combo_title = """
+ぎゃ ぎゅ ぎょ"""
+hiragana_g_combo_body = """
+Regular fusion, voiced."""
+hiragana_z_combo_title = """
+じゃ じゅ じょ"""
+hiragana_z_combo_body = """
+Follows じ's own quirk: ja/ju/jo, not zya/zyu/zyo. That is the last irregular sound in the entire kana set; everything in katakana reuses these exact sounds."""
+hiragana_b_combo_title = """
+びゃ びゅ びょ"""
+hiragana_b_combo_body = """
+Regular fusion, voiced."""
+hiragana_p_combo_title = """
+ぴゃ ぴゅ ぴょ"""
+hiragana_p_combo_body = """
+Regular fusion, voiced."""
+note3_heading = """
+Katakana: same sounds, a different job"""
+note3_body = """
+Katakana encodes the identical sounds you just learned in hiragana; no new pronunciation, only new shapes. It is used for loanwords, foreign names, onomatopoeia, and emphasis, the way italics work in English. If you can read the hiragana table, you already know how to say everything ahead; you are only learning to recognize it in its other outfit."""
+katakana_vowel_title = """
+Vowels"""
+katakana_vowel_body = """
+Same five sounds as hiragana, new shapes."""
+katakana_k_title = """
+K-row"""
+katakana_k_body = """
+Regular."""
+katakana_s_title = """
+S-row"""
+katakana_s_body = """
+シ is \"shi\", same exception as hiragana's し."""
+katakana_t_title = """
+T-row"""
+katakana_t_body = """
+チ is \"chi\" and ツ is \"tsu\", same exceptions as hiragana."""
+katakana_n_title = """
+N-row"""
+katakana_n_body = """
+Regular."""
+katakana_h_title = """
+H-row"""
+katakana_h_body = """
+フ sits between \"hu\" and \"fu\", same as hiragana's ふ."""
+katakana_m_title = """
+M-row"""
+katakana_m_body = """
+Regular."""
+katakana_y_title = """
+Y-row"""
+katakana_y_body = """
+Only three, same as hiragana."""
+katakana_r_title = """
+R-row"""
+katakana_r_body = """
+Same flap sound as hiragana's ら-row."""
+katakana_w_title = """
+W-row"""
+katakana_w_body = """
+ヲ is pronounced \"o\", though you will rarely see it in katakana at all; を almost always appears in hiragana as the particle."""
+katakana_n_standalone_title = """
+ン"""
+katakana_n_standalone_body = """
+Same nasal as hiragana's ん."""
+katakana_g_title = """
+Voiced k"""
+katakana_g_body = """
+Voiced k, same as hiragana."""
+katakana_z_title = """
+Voiced s"""
+katakana_z_body = """
+ジ is \"ji\", same exception as hiragana's じ."""
+katakana_d_title = """
+Voiced t"""
+katakana_d_body = """
+ヂ and ヅ sound identical to ジ and ズ, even rarer here than their hiragana counterparts."""
+katakana_b_title = """
+Voiced h"""
+katakana_b_body = """
+Regular, voiced h-row."""
+katakana_p_title = """
+Handakuten h"""
+katakana_p_body = """
+Regular, handakuten h-row."""
+katakana_k_combo_title = """
+キャ キュ キョ"""
+katakana_k_combo_body = """
+Same fusion as hiragana's kyōon."""
+katakana_s_combo_title = """
+シャ シュ ショ"""
+katakana_s_combo_body = """
+sha/shu/sho, same exception as hiragana's しゃ."""
+katakana_t_combo_title = """
+チャ チュ チョ"""
+katakana_t_combo_body = """
+cha/chu/cho, same exception as hiragana's ちゃ."""
+katakana_n_combo_title = """
+ニャ ニュ ニョ"""
+katakana_n_combo_body = """
+Regular fusion."""
+katakana_h_combo_title = """
+ヒャ ヒュ ヒョ"""
+katakana_h_combo_body = """
+Regular fusion."""
+katakana_m_combo_title = """
+ミャ ミュ ミョ"""
+katakana_m_combo_body = """
+Regular fusion."""
+katakana_r_combo_title = """
+リャ リュ リョ"""
+katakana_r_combo_body = """
+Regular fusion."""
+katakana_g_combo_title = """
+ギャ ギュ ギョ"""
+katakana_g_combo_body = """
+Regular fusion, voiced."""
+katakana_z_combo_title = """
+ジャ ジュ ジョ"""
+katakana_z_combo_body = """
+ja/ju/jo, same exception as hiragana's じゃ."""
+katakana_b_combo_title = """
+ビャ ビュ ビョ"""
+katakana_b_combo_body = """
+Regular fusion, voiced."""
+katakana_p_combo_title = """
+ピャ ピュ ピョ"""
+katakana_p_combo_body = """
+Regular fusion, voiced."""
+note4_heading = """
+The long dash: katakana's long-vowel mark"""
+note4_body = """
+Hiragana lengthens a vowel by repeating a kana; katakana instead uses a plain dash, ー, meaning \"hold the previous vowel one more beat\". コーヒー (kōhī, coffee) is ko-o-hi-i, four beats. This is the most common katakana mistake for new readers: do not skip past it as punctuation, it is a full mora."""
+note5_heading = """
+Extended katakana: sounds borrowed from other languages"""
+note5_body = """
+Katakana grew a handful of extra combinations, all built from small vowel kana, purely to spell foreign sounds that do not occur naturally in Japanese. The next few slides cover them; you will meet them constantly in loanwords like パーティー (party), ヴァイオリン (violin), and チェック (check)."""
+katakana_f_combo_title = """
+ファ フィ フェ フォ"""
+katakana_f_combo_body = """
+An f-sound the regular table has no room for (フ's row only naturally gives fu). Built by pairing フ with a small vowel."""
+katakana_v_title = """
+ヴ"""
+katakana_v_body = """
+A v-sound that does not exist natively in Japanese either. On its own, ヴ reads \"vu\"."""
+katakana_v_combo_title = """
+ヴァ ヴィ ヴェ ヴォ"""
+katakana_v_combo_body = """
+The rest of the v-sounds, built the same way as the f-row: ヴ plus a small vowel."""
+katakana_extended_combo_title = """
+ティ ディ トゥ ドゥ ウィ ウェ ウォ チェ ジェ シェ"""
+katakana_extended_combo_body = """
+The last of the borrowed sounds: \"ti/di\" and \"tu/du\" (タ行/ダ行 only naturally give chi/tsu and ji/zu), \"wi/we/wo\" beyond わ, and \"che/je/she\" alongside the regular ちゃ/じゃ/しゃ. All built the same way, a base consonant plus a small vowel."""
+
+[menu.listen]
+label = "Listen"
+available = "learn new sentences by ear"
+gated = "read more sentences first, listening follows what you have already learned"
+
+[lesson.listening]
+heading = "About listening here"
+body = """
+Read this once.
+
+The recordings are real people, volunteers who read sentences aloud for Tatoeba, the openly licensed corpus this whole app is built on. That is the good news: human voices, real rhythm, real pitch accent. But it is also quite limited: only about 3,500 Japanese sentences have a recording at all, and not every sentence comes with a word-by-word breakdown, because those references were contributed separately and cover roughly two thirds of the corpus. Where they are missing I work the breakdown out myself, which is decent but far from perfect.
+
+I could paper over the gap with synthetic speech and claim two hundred thousand listening items. I'm not going to. Free text-to-speech gets Japanese pitch accent wrong too often to trust, and the two ways around that are both bad deals: either I generate every clip myself and ship them inside the app, or I make you install a TTS engine to run them locally.
+
+So treat this as ear training, not as a listening course. It is here to get you used to the shape of spoken Japanese, the speed, the mora timing, where words end, everything on sentences you have already read and understood. Once that clicks, the real practice is out there: shows, streams, podcasts, YouTube, anything made for Japanese people rather than for learners. Come back here to keep the sentences you know sharp, and do your listening hours on content you actually enjoy."""
+
+[settings.postits]
+label = "Post-it notes"
+
+[settings.audio]
+label = "Audio"
+
+[dictionary]
+title = "look up · {selection}"
+hint = "[\u2191\u2193] entries   [space/PgUp] scroll   [q] back"
+nothing = "Nothing in the dictionary for that selection."
+kanji = "Kanji"
+frequency = "Frequency"
+rank = "Rank {rank}"
+no_glosses = "No modern English gloss for this entry."
+meanings = "Meanings"
+on = "On readings"
+kun = "Kun readings"
+grade = "Grade"
+grade_value = "Grade {grade}"
+strokes = "Strokes"
+
+[exam]
+title = "Exams"
+
+[exam.pick]
+empty = "No exams yet. Press [a] to find an exam folder on your computer and import it."
+hint = "[\u2191\u2193] move  [Enter] open  [e] edit  [m] add media  [a] add exam  [q] back"
+broken = "cannot be read, open it to see why"
+detail = "{level}   {questions} questions"
+
+[exam.problems]
+title = "This exam has problems"
+intro = "Nothing was loaded. Fix these in exam.toml and try again."
+
+[exam.brief]
+mode = "How do you want to take it?"
+study = "Study"
+study_detail = "untimed, tells you answers straight away, replay audio freely"
+exam = "Exam"
+exam_detail = "timed, no feedback until the end, audio replay capped"
+questions = "{count} questions"
+minutes = "{count} min"
+hint = "[\u2191\u2193] choose   [Enter] start   [q] back"
+
+[exam.question]
+part = "part {number}"
+counter = "{index} of {total}"
+flagged = "flagged"
+time = "{minutes}:{seconds}"
+spoken = "(spoken)"
+
+[exam.hint]
+choice = "[1-9] answer   [\u2190\u2192] move   [f] flag   [q] quit"
+choice_audio = "[1-9] answer   [r] replay   [\u2190\u2192] move   [f] flag   [q] quit"
+writing = "[Tab] kana off   [Esc] done"
+writing_kana = "[Tab] kana on   [Esc] done"
+feedback = "[Enter] continue   [q] quit"
+paper = "[Enter] continue   [q] stop here"
+results = "[Enter] go through the questions   [q] back to the menu"
+review = "[\u2190\u2192] move   [q] back"
+
+[exam.feedback]
+correct = "CORRECT"
+wrong = "WRONG"
+answer = "Answer"
+script = "Script"
+
+[exam.paper]
+unanswered = "{count} left unanswered"
+next = "Next paper."
+finish = "That was the last paper."
+
+[exam.writing]
+count = "{count} characters"
+
+[exam.results]
+title = "Results"
+overall = "Overall"
+written.one = "{count} written answer saved"
+written.other = "{count} written answers saved"
+no_scale = "Raw scores only. The JLPT scales its marks and does not publish how, so any number here would be invented."
+known.one = "{count} word you have already learned turned up in a question you missed:"
+known.other = "{count} words you have already learned turned up in questions you missed:"
+known_none = "None of the words you have learned turned up in a question you missed."
+
+[exam.review]
+title = "Going through the questions"
+unanswered = "you left this one blank"
+
+[picker]
+title = "Find the exam folder"
+media_title = "Pick an audio file or an image"
+document_title = "Pick a document, or a folder of them"
+source_title = "Pick a source descriptor (.toml)"
+hint_file = "[\u2191\u2193] move  [\u2190\u2192] up/open  [Enter] pick  [.] hidden  [q] cancel"
+hint_either = "[\u2191\u2193] move  [\u2190\u2192] open  [Enter] pick file  [s] pick folder  [q] cancel"
+hint = "[\u2191\u2193] move  [\u2190\u2192] up/open  [s] choose  [.] hidden  [q] cancel"
+empty = "nothing in here"
+holds_exam = "✦ holds an exam"
+home = "Home"
+desktop = "Desktop"
+downloads = "Downloads"
+documents = "Documents"
+
+[exam.install]
+hint = "[\u2191\u2193] choose   [Enter] confirm   [q] cancel"
+found = "{papers} papers · {questions} questions"
+rejected = "This folder holds an exam.toml, but it cannot be read:"
+copy_yes = "Copy it into my exams folder"
+copy_no = "Cancel"
+copied = "Copied. It is now in your exams folder."
+remove_question = "Delete the original folder? This cannot be undone."
+remove_yes = "Delete the original"
+remove_no = "Keep the original where it is"
+removed = "{title} imported, original deleted."
+kept = "Imported, but the original could not be deleted: {error}"
+media_added = "Copied in. Reference it in exam.toml as \"{path}\"."
+no_editor = "Could not open an editor: {error}. Set $EDITOR, or edit exam.toml yourself."
+
+[source.local]
+label = "Your own files"
+description = "Text you already have, a .txt or .md file, or a whole folder of them. Nothing is uploaded; clihongo reads the text and keeps it in your library."
+caveat = "UTF-8 text only. Shift_JIS files (most Aozora downloads) are not read yet."
+
+[reading.declared]
+description = "A source you added yourself."
+caveat = "Added from a descriptor on this machine, so it is only as reliable as the site behind it."
+
+[reading.discover]
+title = "Add a source"
+hint = "Paste a site address, then [enter]  ·  [esc] cancel"
+working = "Looking for an interface this site can be read through…"
+found = "Found: {shape}"
+summary = "{label} — {kind}, {count} results came back."
+keep = "[enter] add it  ·  [esc] discard"
+nothing = "Nothing readable was found at {url}."
+tried = "Tried: {shapes}."
+advice = "Sites that build their pages in the browser and keep no public interface can't be read this way. If you know the address of the site's data interface or its feed, paste that instead."
+bad_url = "That doesn't look like a site address."
+
+[reading.import]
+title = "Adding documents"
+kept.one = "{count} document added to your library."
+kept.other = "{count} documents added to your library."
+empty_folder = "No readable files in there. clihongo reads: {kinds}"
+
+[reading.source]
+built_in = "{label} ships with clihongo, so it can't be removed."
+remove = "Remove {label}?"
+remove_hint = "[enter] remove  ·  [esc] keep it"
+title = "Adding a source"
+smoke_failed = "The descriptor parsed, but the site did not answer as described. Nothing was saved."
+smoke_empty = "The descriptor parsed and the site answered, but nothing came back. Check the items path. Nothing was saved."
+added = "{label} added, its first request returned {count} results."

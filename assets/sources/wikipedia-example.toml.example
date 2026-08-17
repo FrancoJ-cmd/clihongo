@@ -1,0 +1,18 @@
+id = "wikipedia-example"
+label = "Wikipedia (example descriptor)"
+kind = "article"
+lang = "ja"
+description = "A worked example. It reimplements the built-in Wikipedia source with nothing but this file, so you can see every field against an API that really answers."
+caveat = "Redundant with the built-in Wikipedia source — it exists to be copied and edited, not used."
+
+[search]
+url = "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch={query}&srlimit={limit}&format=json&formatversion=2"
+items = "query.search"
+reference = "title"
+title = "title"
+words = "wordcount"
+
+[fetch]
+url = "https://ja.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles={reference}&format=json&formatversion=2&redirects=1"
+title = "query.pages.0.title"
+body = "query.pages.0.extract"

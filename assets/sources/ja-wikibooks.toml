@@ -1,0 +1,24 @@
+id = "ja-wikibooks"
+label = "ウィキブックス — Wikibooks (ja)"
+kind = "article"
+lang = "ja"
+description = "Free textbooks and study guides in Japanese — school subjects, languages, law, cooking. Freely licensed (CC BY-SA), so this source ships with clihongo."
+caveat = "Quality varies by subject: some books are complete, some are a stub and a heading. Legal and science entries lean heavily on technical vocabulary."
+
+[suggest]
+url = "https://ja.wikibooks.org/w/api.php?action=query&list=random&rnnamespace=0&rnlimit={limit}&format=json&formatversion=2"
+items = "query.random"
+reference = "title"
+title = "title"
+
+[search]
+url = "https://ja.wikibooks.org/w/api.php?action=query&list=search&srsearch={query}&srlimit={limit}&format=json&formatversion=2"
+items = "query.search"
+reference = "title"
+title = "title"
+words = "wordcount"
+
+[fetch]
+url = "https://ja.wikibooks.org/w/api.php?action=query&prop=extracts&explaintext=1&titles={reference}&format=json&formatversion=2&redirects=1"
+title = "query.pages.0.title"
+body = "query.pages.0.extract"

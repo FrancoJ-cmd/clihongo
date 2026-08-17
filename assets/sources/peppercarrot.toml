@@ -1,0 +1,15 @@
+id = "peppercarrot"
+label = "ペッパー＆キャロット — Pepper&Carrot"
+kind = "manga"
+lang = "ja"
+description = "A free, open-source webcomic about a young witch and her cat, fully translated into Japanese. Licensed CC BY 4.0 by David Revoy — free to read, share and adapt with credit."
+caveat = "The Japanese is a translation from French, not native writing, and the art is European rather than manga-styled. Both make it unusually gentle reading: short lines, everyday vocabulary, plenty of context in the pictures."
+
+[index]
+url = "https://www.peppercarrot.com/ja/webcomics/peppercarrot.html"
+items = "a[href*='/ja/webcomic/ep']"
+
+[pages]
+url = "{reference}"
+images = "div.webcomic-page img"
+title = "title"

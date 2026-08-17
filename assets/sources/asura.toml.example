@@ -1,0 +1,35 @@
+id = "asura"
+label = "Asura Scans"
+kind = "manga"
+lang = "en"
+description = "A worked manga descriptor — series, chapters and page images over a plain JSON API."
+caveat = "Scanlation, and the text is English. It is here because every step can be verified, not as study material."
+referer = "https://asurascans.com/"
+
+[suggest]
+url = "https://api.asurascans.com/api/series?page=1"
+items = "data"
+reference = "slug"
+title = "title"
+snippet = "description"
+words = "chapter_count"
+
+[search]
+url = "https://api.asurascans.com/api/search?q={query}"
+items = "data"
+reference = "slug"
+title = "title"
+snippet = "description"
+words = "chapter_count"
+
+[chapters]
+url = "https://api.asurascans.com/api/series/{reference}/chapters"
+items = "data"
+reference = "slug"
+number = "number"
+newest_first = true
+
+[pages]
+url = "https://api.asurascans.com/api/series/{reference}/chapters/{chapter}"
+items = "data.chapter.pages"
+image = "url"

@@ -1,0 +1,24 @@
+id = "ja-wikivoyage"
+label = "ウィキボヤージュ — Wikivoyage (ja)"
+kind = "article"
+lang = "ja"
+description = "Travel guides written in plain, practical modern Japanese — places, transport, food, phrases. Freely licensed (CC BY-SA), so this source ships with clihongo."
+caveat = "Around 1,800 articles, so the random suggestion pool is small. Search works well when you have a place in mind."
+
+[suggest]
+url = "https://ja.wikivoyage.org/w/api.php?action=query&list=random&rnnamespace=0&rnlimit={limit}&format=json&formatversion=2"
+items = "query.random"
+reference = "title"
+title = "title"
+
+[search]
+url = "https://ja.wikivoyage.org/w/api.php?action=query&list=search&srsearch={query}&srlimit={limit}&format=json&formatversion=2"
+items = "query.search"
+reference = "title"
+title = "title"
+words = "wordcount"
+
+[fetch]
+url = "https://ja.wikivoyage.org/w/api.php?action=query&prop=extracts&explaintext=1&titles={reference}&format=json&formatversion=2&redirects=1"
+title = "query.pages.0.title"
+body = "query.pages.0.extract"

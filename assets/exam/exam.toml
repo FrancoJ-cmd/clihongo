@@ -1,0 +1,115 @@
+[exam]
+id = "example"
+title = "clihongo example exam"
+level = "N5"
+author = "clihongo"
+description = "A short N5-shaped exam written for clihongo. Not a JLPT paper."
+
+[[paper]]
+id = "vocabulary"
+title = "言語知識（文字・語彙）"
+minutes = 6
+
+  [[paper.part]]
+  number = 1
+  instructions = "＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。"
+
+    [[paper.part.question]]
+    text = "わたしの へやは [広い]です。"
+    options = ["ひるい", "ひろい", "こうい", "からい"]
+    answer = 2
+    explanation = "広い is ひろい. こう is the on'yomi of 校/高, not 広 in this word, and からい is 辛い."
+
+    [[paper.part.question]]
+    text = "まいあさ [新聞]を よみます。"
+    options = ["しんぶん", "しんもん", "じんぶん", "しんぷん"]
+    answer = 1
+    explanation = "聞 is ぶん here, not もん. 新 keeps its plain し-, so じんぶん is out."
+
+  [[paper.part]]
+  number = 2
+  instructions = "（　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。"
+
+    [[paper.part.question]]
+    text = "きのうは あめでしたから、（　）を つかいました。"
+    options = ["かさ", "くつ", "めがね", "じてんしゃ"]
+    answer = 1
+    explanation = "あめ (rain) points at かさ (umbrella). から marks the reason."
+
+[[paper]]
+id = "grammar-reading"
+title = "言語知識（文法）・読解"
+minutes = 12
+
+  [[paper.part]]
+  number = 1
+  instructions = "（　）に 何を 入れますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。"
+
+    [[paper.part.question]]
+    text = "わたしは まいあさ 六時（　）おきます。"
+    options = ["に", "を", "で", "が"]
+    answer = 1
+    explanation = "A clock time takes に. で marks a place or a means, を a direct object."
+
+    [[paper.part.question]]
+    text = "あした ともだち（　）えいがを 見ます。"
+    options = ["に", "と", "を", "で"]
+    answer = 2
+    explanation = "と marks the person you do something together with."
+
+  [[paper.part]]
+  number = 2
+  instructions = "★ に 入る ものは どれですか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。"
+
+    [[paper.part.question]]
+    text = "わたしは ＿ ＿ ★ ＿ ならいました。"
+    options = ["に", "日本語", "せんせい", "を"]
+    answer = 2
+    explanation = "せんせい に 日本語 を ならいました — 3 1 2 4. The starred slot is the third, so the answer is 日本語."
+
+  [[paper.part]]
+  number = 3
+  instructions = "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。"
+  passage = """
+わたしは 山田です。せんしゅうの 日曜日、ともだちと 海へ 行きました。
+あさは あめでしたが、ひるから いい てんきに なりました。
+海で しゃしんを たくさん とりました。ひるごはんは ともだちが つくった
+おにぎりを 食べました。とても おいしかったです。らいげつ また 行きたいです。
+"""
+
+    [[paper.part.question]]
+    text = "山田さんは いつ 海へ 行きましたか。"
+    options = ["きのう", "せんしゅうの 日曜日", "らいげつ", "きょう"]
+    answer = 2
+    explanation = "らいげつ また 行きたい is a wish about next month, not a past trip."
+
+    [[paper.part.question]]
+    text = "ひるごはんは どうでしたか。"
+    options = [
+      "ともだちが つくって、おいしかった。",
+      "山田さんが つくって、おいしかった。",
+      "海の みせで 買った。",
+      "食べませんでした。",
+    ]
+    answer = 1
+    explanation = "ともだちが つくった おにぎり — the friend made them, and とても おいしかった."
+
+[[paper]]
+id = "writing"
+title = "作文"
+minutes = 15
+
+  [[paper.part]]
+  number = 1
+  kind = "writing"
+  instructions = "つぎの テーマで 文を 書いて ください。"
+
+    [[paper.part.question]]
+    prompt = "あなたの すきな きせつに ついて 書いて ください。どうして すきですか。りゆうも 書いて ください。"
+    min_chars = 80
+    max_chars = 200
+    checklist = [
+      "すきな きせつを 書きましたか。",
+      "りゆうを 「〜から」で 書きましたか。",
+      "ぜんぶ 「です・ます」で 書きましたか。",
+    ]

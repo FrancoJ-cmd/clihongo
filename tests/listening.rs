@@ -130,7 +130,7 @@ fn the_audio_index_links_recordings_to_the_sentence_that_owns_them() {
     assert_eq!(
         linked,
         vec![(sentence, 1682)],
-        "column 0 is the sentence, column 1 is the recording — reversing them links foreign audio"
+        "column 0 is the sentence, column 1 is the recording, reversing them links foreign audio"
     );
 
     assert_eq!(

@@ -777,7 +777,7 @@ pub fn read_descriptor(path: &Path) -> std::result::Result<Descriptor, String> {
         if descriptor.suggest.is_some() || descriptor.search.is_some() || descriptor.fetch.is_some()
         {
             return Err(
-                "[feed] stands on its own — it cannot be mixed with the JSON blocks".to_string(),
+                "[feed] stands on its own, it cannot be mixed with the JSON blocks".to_string(),
             );
         }
 

@@ -300,7 +300,7 @@ fn mediawiki(client: &Client, base: &str, host: &str) -> Option<Found> {
 label = "{label}"
 kind = "article"
 lang = "ja"
-description = "Discovered automatically — a MediaWiki wiki at {host}."
+description = "Discovered automatically. A MediaWiki wiki at {host}."
 
 [suggest]
 url = "{base}{root}?action=query&list=random&rnnamespace=0&rnlimit={{limit}}&format=json&formatversion=2"
@@ -392,7 +392,7 @@ fn wordpress(client: &Client, base: &str, host: &str) -> Option<Found> {
 label = "{label}"
 kind = "{document}"
 lang = "ja"
-description = "Discovered automatically — a WordPress site at {host}, reading its \"{kind}\"."
+description = "Discovered automatically. A WordPress site at {host}, reading its \"{kind}\"."
 
 [suggest]
 url = "{base}/wp-json/wp/v2/{kind}?per_page={{limit}}"
@@ -593,7 +593,7 @@ fn json_api(client: &Client, base: &str, host: &str, page: &str, until: Instant)
 label = "{label}"
 kind = "{kind}"
 lang = "ja"
-description = "Discovered automatically — a JSON API at {api}."
+description = "Discovered automatically. A JSON API at {api}."
 referer = "{base}/"
 
 [suggest]
@@ -730,7 +730,7 @@ fn feed_descriptor(host: &str, url: &str) -> Found {
 label = "{label}"
 kind = "article"
 lang = "ja"
-description = "Discovered automatically — a feed at {url}."
+description = "Discovered automatically. A feed at {url}."
 caveat = "Feeds usually carry summaries rather than whole articles."
 
 [feed]

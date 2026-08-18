@@ -6,7 +6,7 @@ use crossterm::terminal::{disable_raw_mode, enable_raw_mode};
 
 fn main() -> io::Result<()> {
     enable_raw_mode()?;
-    println!("type something — Esc quits\r");
+    println!("type something, Esc quits\r");
 
     let mut typed = String::new();
 

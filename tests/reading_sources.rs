@@ -515,7 +515,7 @@ fn an_absolute_reference_is_not_percent_encoded_into_the_url() {
             &[("query", "https://evil.example/")]
         ),
         "https://example.org/s?q=https%3A%2F%2Fevil.example%2F",
-        "only reference and chapter pass URLs through — a search term never does"
+        "only reference and chapter pass URLs through, a search term never does"
     );
 }
 

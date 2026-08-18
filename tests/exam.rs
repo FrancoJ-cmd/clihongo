@@ -19,7 +19,7 @@ fn parse(source: &str) -> Result<format::Loaded, Vec<format::Problem>> {
 fn reasons(problems: &[format::Problem]) -> String {
     problems
         .iter()
-        .map(|problem| format!("{} — {}", problem.where_at, problem.message))
+        .map(|problem| format!("{}: {}", problem.where_at, problem.message))
         .collect::<Vec<_>>()
         .join("; ")
 }

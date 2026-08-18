@@ -151,7 +151,7 @@ fn scan(text: &str) -> Result<Vec<Piece>, String> {
                 flush(&mut plain, &mut pieces);
                 pieces.push(Piece::Ruby { base, reading });
             }
-            ']' | '}' => return Err(format!("a stray {character} — escape it as \\{character}")),
+            ']' | '}' => return Err(format!("a stray {character}, escape it as \\{character}")),
             _ => plain.push(character),
         }
     }
@@ -176,11 +176,6 @@ pub fn plain(text: &str) -> String {
 }
 
 pub fn resolve(folder: &Path, relative: &str) -> Option<PathBuf> {
-    let direct = folder.join(relative.replace('\\', "/"));
-    if direct.exists() {
-        return Some(direct);
-    }
-
     let mut walked = folder.to_path_buf();
 
     for wanted in relative.replace('\\', "/").split('/') {
@@ -231,7 +226,7 @@ impl<'a> Checker<'a> {
             self.fault(
                 where_at,
                 format!(
-                    "audio \"{relative}\" is a format clihongo cannot play — convert it to one of {}",
+                    "audio \"{relative}\" is a format clihongo cannot play, convert it to one of {}",
                     PLAYABLE.join(", ")
                 ),
             );
@@ -250,7 +245,7 @@ impl<'a> Checker<'a> {
                     self.fault(
                         where_at,
                         format!(
-                            "{label} \"{relative}\" only matches when case is ignored — it is really \"{}\"",
+                            "{label} \"{relative}\" only matches when case is ignored, it is really \"{}\"",
                             path.strip_prefix(self.folder).unwrap_or(&path).display()
                         ),
                     );
@@ -268,7 +263,7 @@ fn check_choice(checker: &mut Checker, where_at: &str, question: &Question) {
         }
         (0, Some(_)) => {}
         (_, Some(_)) => checker.fault(where_at, "options and spoken_options cannot both be set"),
-        (1, None) => checker.fault(where_at, "only one option — a question needs at least 2"),
+        (1, None) => checker.fault(where_at, "only one option, a question needs at least 2"),
         _ => {}
     }
 
@@ -276,7 +271,7 @@ fn check_choice(checker: &mut Checker, where_at: &str, question: &Question) {
 
     match question.answer {
         None => checker.fault(where_at, "no answer"),
-        Some(0) => checker.fault(where_at, "answer is 0 — answers count from 1"),
+        Some(0) => checker.fault(where_at, "answer is 0, answers count from 1"),
         Some(answer) if answer > choices => {
             checker.fault(
                 where_at,
@@ -287,7 +282,7 @@ fn check_choice(checker: &mut Checker, where_at: &str, question: &Question) {
     }
 
     if question.text.is_none() && question.audio.is_none() {
-        checker.fault(where_at, "neither text nor audio — nothing to ask");
+        checker.fault(where_at, "neither text nor audio, nothing to ask");
     }
 
     if question.prompt.is_some() {
@@ -365,7 +360,7 @@ fn validate(folder: &Path, exam: &Exam) -> Vec<Problem> {
             }
 
             if part.passage.is_some() && part.passage_file.is_some() {
-                checker.fault(&at, "both passage and passage_file — pick one");
+                checker.fault(&at, "both passage and passage_file, pick one");
             }
 
             if part.question.is_empty() {

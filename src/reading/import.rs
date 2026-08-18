@@ -74,7 +74,7 @@ pub fn add_document(conn: &Connection, source: &dyn Source) -> io::Result<Import
     for path in &files {
         match keep(conn, source, path) {
             Ok(_) => kept += 1,
-            Err(reason) => failures.push(format!("{} — {reason}", path.display())),
+            Err(reason) => failures.push(format!("{}: {reason}", path.display())),
         }
     }
 
